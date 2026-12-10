@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" role="img" aria-label="Section 02: CAPABILITIES">
+<title>02 // CAPABILITIES</title>
+<style>text{font-family:'FM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<path d="M 2 16 L 19 16 L 2 33 Z" fill="#F5C400"/>
+<text x="30" y="30" font-size="16" letter-spacing="4"><tspan fill="#F5C400">02</tspan><tspan fill="#5A5A62"> // </tspan><tspan fill="#EDEDEF">CAPABILITIES</tspan></text>
+<line x1="286.8" y1="24.5" x2="753.6" y2="24.5" stroke="#26262B" stroke-width="1.5"/>
+<text x="900" y="29" text-anchor="end" font-size="11" letter-spacing="3" fill="#5A5A62">ARSENAL LOADED</text>
+</svg>

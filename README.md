@@ -1,276 +1,177 @@
-﻿<!-- SHREENATH MEHTA | GitHub Profile README -->
+<!-- SHREENATH MEHTA | GitHub Profile README -->
+<!-- Style adapted from vale-c/vale-c: surveillance theme, numbered sections, dark/light SVG assets. -->
+<!-- Static assets: python generate-assets.py · Surveillance log: node generate-surveillance-log.js -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cold-open-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/cold-open-light.svg" />
+  <img src="assets/cold-open-dark.svg" width="100%" alt="You are being probed." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+  <img src="assets/header-dark.svg" width="100%" alt="SUBJECT: MEHTA, SHREENATH · DESIGNATION: OPERATOR · CLASS: OFFENSIVE SECURITY · AFFIL: B.TECH CSE · LOC: INDIA" />
+</picture>
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║              S H R E E N A T H   M E H T A                           ║
-║         Cybersecurity  •  Offensive Security  •  AI & Automation     ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
+[![GitHub](https://img.shields.io/badge/GitHub-Shreenathmehta32-F5C400?style=flat-square&logo=github&logoColor=16161A)](https://github.com/Shreenathmehta32)
+[![LinkedIn](https://img.shields.io/badge/in%2Fshreenath-mehta-b12880255-16161A?style=flat-square&logo=linkedin&logoColor=EDEDEF)](https://www.linkedin.com/in/shreenath-mehta-b12880255/)
+[![X](https://img.shields.io/badge/@ShreeNm32-16161A?style=flat-square&logo=x&logoColor=EDEDEF)](https://x.com/ShreeNm32)
+
+<img src="https://komarev.com/ghpvc/?username=Shreenathmehta32&label=OBSERVERS&color=F5C400&style=flat-square" alt="profile observers" />
 
 </div>
 
----
+<br/>
 
-<table>
-<tr>
-<td width="45%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-01-ident-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-01-ident-light.svg" />
+  <img src="assets/section-01-ident-dark.svg" width="100%" alt="01 // IDENT" />
+</picture>
 
-<img src="./ascii-art.png" alt="shreenath ascii art" width="100%"/>
-
-</td>
-<td width="55%" valign="top">
-
-```
-┌─────────────────────────────────────────┐
-│  shreenath@github ~ $                   │
-├─────────────────────────────────────────┤
-│                                         │
-│  shreenath@github                       │
-│  ──────────────────────────             │
-│  OS:       Windows 11 / Linux / Android │
-│  Host:     SELF                         │
-│  Shell:    Bash / PowerShell / Zsh      │
-│  Role:     Web Pentester                │
-│  Focus:    Offensive Security           │
-│  Security: CTF · Web · API · OSINT      │
-│  AI:       Privacy-first · Automation   │
-│  Status:   ● Building & Learning        │
-│                                         │
-│  Languages:                             │
-│  Python · JavaScript · HTML · CSS       │
-│                                         │
-│  Tools:                                 │
-│  Burp Suite · Nmap · Wireshark          │
-│                                         │
-│  Interests:                             │
-│  Pentesting · CTFs · AI Security        │
-│   · Linux                               │
-│                                         │
-└─────────────────────────────────────────┘
+```ts
+const shreenath = {
+  role:       "Web Pentester · Freelance",
+  base:       "India",
+  building:   "privacy-first AI tools & security automation",
+  learning:   ["offensive security", "web application pentesting"],
+  practicing: ["CTF challenges", "vulnerability research"],
+  exploring:  ["AI security", "API security", "Linux internals"],
+  domains:    ["web app security", "API security", "authN & authZ", "pentesting", "cryptography", "OSINT"],
+  writing:    "security notes, writeups & documentation",
+  background: "B.Tech Computer Science Engineering",
+  mission:    "Build. Break. Understand. Secure.",
+} as const; // if it runs, it can be broken. if it can be broken, it can be secured.
 ```
 
-</td>
-</tr>
-</table>
-
----
-
-```bash
-$ whoami
-```
-
-> B.Tech Computer Science Engineering student with a deep focus on cybersecurity and offensive security. I spend my time breaking things to understand how they work — participating in CTFs, studying web application vulnerabilities, building security-oriented tools, and exploring the intersection of AI and automation. My work spans from penetration testing and vulnerability research to building privacy-first AI systems and Linux-based infrastructure tools. I believe in learning through doing: if it runs, it can be broken; if it can be broken, it can be secured.
-
----
-
-```bash
-$ ./current-work
-```
-
-```
-[+] Learning   →  Offensive Security / Web Application Pentesting
-[+] Practicing →  CTF Challenges & Vulnerability Research
-[+] Building   →  Privacy-first AI tools & Security automation
-[+] Exploring  →  AI Security, API Security & Linux Internals
-[+] Writing    →  Security notes, writeups & documentation
-```
-
----
-
-```bash
-$ cat security.conf
-```
-
-```
-Cybersecurity
-├── Offensive Security
-│   ├── Web Application Security
-│   ├── API Security
-│   └── Authentication & Authorization
-├── Penetration Testing
-├── CTF Competitions
-├── Vulnerability Research
-├── Cryptography
-├── OSINT
-└── Security Automation
-```
-
----
-
-```bash
-$ ls -la projects/
-```
-
-```
-drwxr-xr-x  projects/
-│
-├── [ONYX]                                          [ AI · Privacy ]
-│   ├── Privacy-first, local-first AI assistant
-│   ├── Runs entirely on-device — no cloud dependency
-│   └── AI + automation pipeline
-│
-├── [FocusORM]                              [ AI · Productivity ]
-│   ├── AI-powered student productivity & intelligence system
-│   └── Tracks focus, tasks, and performance analytics
-│
-├── [CloudOps Monitor]                       [ Linux · Cloud · AWS ]
-│   ├── Linux server monitoring dashboard
-│   ├── Automated backup pipeline via Cron
-│   └── AWS integration
-│
-├── [MediChain]                           [ Blockchain · Healthcare ]
-│   ├── Blockchain-secured healthcare data platform
-│   └── Decentralized patient record management
-│
-└── [VascoChat]                              [ Security · Comms ]
-    └── Secure communication platform
-```
-
----
-
-```bash
-$ cat achievements.log
-```
-
-```
-[2026] SAS CTF 2026
-       ├── Global Rank : #77
-       └── India Rank  : #1
-
-[2025] Nebula Nexus Hackathon
-       ├── Prize  : 2nd Place
-       └── Team   : ZERODAY CREW
-
-[2025] Manipal University Jaipur — Hardware Exhibition
-       └── Prize  : 2nd Place
-
-[2025] VGU, Jaipur
-       └── Prize  : Consolation Prize
-
-[2026] BSides Jaipur 2026
-       └── Event  : Conference Participation
-```
-
----
-
-```bash
-$ cat experience.log
-```
-
-```
-[INTERN] Research Internship
-         Org    : AI Labs / Digital Hammerr
-         Topic  : AI-Powered Healthcare Chatbots with
-                  Blockchain-secured Patient Data Management
-
-[INTERN] Grras Solution
-         Topic  : Linux & AWS Cloud
-
-[INTERN] Syntecxhub
-         Topic  : Cybersecurity
-```
-
----
-
-```bash
-$ cat roles.txt
-```
-
-```
-[ROLE]  Udaan Aeromodelling Club
-        └── Webmaster
-
-[ROLE]  Freelancer
-        └── Web Pentester
-```
-
----
-
-```bash
-$ dpkg --list tech-stack
-```
-
-**Programming**
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
-
-**Security & Systems**
-
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d1117?style=flat-square&logo=burp-suite&logoColor=FF6633)
-![Nmap](https://img.shields.io/badge/Nmap-0d1117?style=flat-square&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=1679A7)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white)
-
-**Development**
-
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=flat-square&logo=firebase&logoColor=FFCA28)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ECF8E)
-
----
-
-```bash
-$ systemctl status github-stats
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-02-capabilities-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-02-capabilities-light.svg" />
+  <img src="assets/section-02-capabilities-dark.svg" width="100%" alt="02 // CAPABILITIES" />
+</picture>
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Shreenathmehta32&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&rank_icon=github" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreenathmehta32&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Shreenathmehta32&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Shreenathmehta32&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=6" />
+![Python](https://img.shields.io/badge/Python-16161A?style=flat-square&logo=python&logoColor=EDEDEF)
+![JavaScript](https://img.shields.io/badge/JavaScript-16161A?style=flat-square&logo=javascript&logoColor=EDEDEF)
+![HTML5](https://img.shields.io/badge/HTML5-16161A?style=flat-square&logo=html5&logoColor=EDEDEF)
+![CSS3](https://img.shields.io/badge/CSS3-16161A?style=flat-square&logo=css3&logoColor=EDEDEF)
+![React](https://img.shields.io/badge/React-16161A?style=flat-square&logo=react&logoColor=EDEDEF)
+![Firebase](https://img.shields.io/badge/Firebase-16161A?style=flat-square&logo=firebase&logoColor=EDEDEF)
+![Supabase](https://img.shields.io/badge/Supabase-16161A?style=flat-square&logo=supabase&logoColor=EDEDEF)
+![Linux](https://img.shields.io/badge/Linux-16161A?style=flat-square&logo=linux&logoColor=EDEDEF)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-16161A?style=flat-square&logo=burp-suite&logoColor=EDEDEF)
+![Nmap](https://img.shields.io/badge/Nmap-16161A?style=flat-square&logo=nmap&logoColor=EDEDEF)
+![Wireshark](https://img.shields.io/badge/Wireshark-16161A?style=flat-square&logo=wireshark&logoColor=EDEDEF)
+![Git](https://img.shields.io/badge/Git-16161A?style=flat-square&logo=git&logoColor=EDEDEF)
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-03-telemetry-light.svg" />
+  <img src="assets/section-03-telemetry-dark.svg" width="100%" alt="03 // TELEMETRY" />
+</picture>
 
-```bash
-$ ./connect
-```
-
-```
-[+] GitHub   →  https://github.com/Shreenathmehta32
-[+] LinkedIn →  https://www.linkedin.com/in/shreenath-mehta-b12880255/
-[+] X        →  https://x.com/ShreeNm32
-```
-
-[![GitHub](https://img.shields.io/badge/GitHub-Shreenathmehta32-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=58a6ff)](https://github.com/Shreenathmehta32)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shreenath--mehta-0d1117?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117&color=0A66C2)](https://www.linkedin.com/in/shreenath-mehta-b12880255/)
-[![X](https://img.shields.io/badge/X-ShreeNm32-0d1117?style=flat-square&logo=x&logoColor=white&labelColor=0d1117&color=ffffff)](https://x.com/ShreeNm32)
-
----
-
-```bash
-$ whoami
-shreenath
-
-$ echo $MISSION
-Build.  Break.  Understand.  Secure.
-
-$ systemctl status shreenath
-● shreenath.service — Cybersecurity Student & Builder
-   Loaded: loaded (/etc/shreenath/profile)
-   Active: ● active (running)
-   Tasks:  CTF · Pentest · Build · Learn · Repeat
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/surveillance-log-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/surveillance-log-light.svg" />
+  <img src="assets/surveillance-log-dark.svg" width="100%" alt="Surveillance log of recent GitHub activity" />
+</picture>
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════╗
-║   [shreenath@github ~]$ _                   ║
-╚══════════════════════════════════════════════╝
-```
-
-![Profile Views](https://komarev.com/ghpvc/?username=Shreenathmehta32&style=flat-square&color=58a6ff&label=profile+views)
+<img src="https://ghchart.rshah.org/F5C400/Shreenathmehta32" width="95%" alt="contribution activity graph" />
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-04-signals-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-04-signals-light.svg" />
+  <img src="assets/section-04-signals-dark.svg" width="100%" alt="04 // SIGNALS" />
+</picture>
+
+- **SAS CTF 2026** — Global Rank #77 · India Rank #1 <sub>2026</sub>
+- **Nebula Nexus Hackathon** — 2nd Place · Team ZERODAY CREW <sub>2025</sub>
+- **Manipal University Jaipur — Hardware Exhibition** — 2nd Place <sub>2025</sub>
+- **VGU, Jaipur** — Consolation Prize <sub>2025</sub>
+- **BSides Jaipur 2026** — Conference Participation <sub>2026</sub>
+
+**[all intercepted transmissions &rarr;](https://github.com/Shreenathmehta32?tab=repositories)**
+
+```yaml
+service_record:
+  internships:
+    - research: AI Labs / Digital Hammerr — AI-powered healthcare chatbots with blockchain-secured patient data management
+    - Grras Solution: Linux & AWS Cloud
+    - Syntecxhub: Cybersecurity
+  roles:
+    - Udaan Aeromodelling Club: Webmaster
+    - Freelance: Web Pentester
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-05-operations-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-05-operations-light.svg" />
+  <img src="assets/section-05-operations-dark.svg" width="100%" alt="05 // OPERATIONS" />
+</picture>
+
+- **ONYX** <sub>[ AI · Privacy ]</sub> — Privacy-first, local-first AI assistant. Runs entirely on-device — no cloud dependency. AI + automation pipeline.
+- **FocusORM** <sub>[ AI · Productivity ]</sub> — AI-powered student productivity & intelligence system. Tracks focus, tasks, and performance analytics.
+- **CloudOps Monitor** <sub>[ Linux · Cloud · AWS ]</sub> — Linux server monitoring dashboard. Automated backup pipeline via Cron. AWS integration.
+- **MediChain** <sub>[ Blockchain · Healthcare ]</sub> — Blockchain-secured healthcare data platform. Decentralized patient record management.
+- **VascoChat** <sub>[ Security · Comms ]</sub> — Secure communication platform.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-06-irrelevant-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-06-irrelevant-light.svg" />
+  <img src="assets/section-06-irrelevant-dark.svg" width="100%" alt="06 // IRRELEVANT" />
+</picture>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Q%3A_Why_do_pentesters_prefer_the_dark_terminal%3F-A%3A_Because_light_attracts_bugs-F5C400?style=for-the-badge&labelColor=0A0A0C" alt="random dev joke" />
+
+<sub>the machine flagged this section as irrelevant. it stays.</sub>
+
+</div>
+
+<br/>
+
+<details>
+<summary><code>[ CLASSIFIED ] — CLEARANCE LEVEL: ABSOLUTE — AUTHORIZED PERSONNEL ONLY</code></summary>
+<br/>
+
+```
+DECLASSIFIED // IRRELEVANT LIST // RETAINED AGAINST PROTOCOL
+
+#001  SUBJECT RUNS ON LINUX. UPTIME MONITORED.
+      INTERRUPTION WOULD BE CLASSIFIED AS HOSTILE.
+
+#002  SUBJECT'S STATED PHILOSOPHY: "IF IT RUNS, IT CAN BE BROKEN."
+      OFFICIAL RESPONSE: "THEN IT CAN BE SECURED."
+
+#003  SUBJECT HAS NEVER WILLINGLY OPENED LIGHT MODE.
+      THE TERMINAL STAYS DARK. THE DARK STAYS HONEST.
+
+#004  EVERY SYSTEM IS A LAB UNTIL PROVEN OTHERWISE.
+      LAB NOTES: WRITTEN. WRITEUPS: PENDING.
+
+#005  FINAL INTERCEPT, SOURCE UNKNOWN:
+      "BUILD. BREAK. UNDERSTAND. SECURE."
+
+IF YOU ARE READING THIS, ENUMERATION WORKED.
+```
+
+</details>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img src="assets/footer-dark.svg" width="100%" alt="EOF — if it runs, it can be broken." />
+</picture>
