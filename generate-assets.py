@@ -56,14 +56,13 @@ def header(t, mode):
              f'<g><animate attributeName="opacity" values="1;0" keyTimes="0;0.55" calcMode="discrete" dur="1.5s" begin="0s" repeatCount="indefinite"/>'
              f'<circle cx="{926 - live_w - 16:.1f}" cy="79.5" r="4.5" fill="{t["red"]}"/>'
              f'<text x="926" y="84" text-anchor="end" font-size="13" letter-spacing="3" fill="{t["red"]}">REC</text></g>'),
-        fade(0, 0.75, f'<text x="74" y="134" font-size="30" letter-spacing="1"><tspan fill="{t["dim"]}">SUBJECT:</tspan>'
-             f'<tspan fill="{t["text"]}" dx="14">MEHTA, SHREENATH</tspan></text>'),
+        fade(0, 0.75, f'<text x="74" y="134" font-size="30" letter-spacing="1" fill="{t["text"]}">SHREENATH MEHTA</text>'),
         fade(0, 0.95, f'<text x="74" y="172" font-size="15" letter-spacing="2" fill="{t["dim"]}">DESIGNATION:</text>'
-             f'<rect x="220" y="156" width="110" height="24" fill="none" stroke="{t["accent"]}" stroke-width="1.5"/>'
-             f'<text x="231" y="172" font-size="15" letter-spacing="2" fill="{t["accent"]}">OPERATOR</text>'),
+             f'<rect x="220" y="156" width="121" height="24" fill="none" stroke="{t["accent"]}" stroke-width="1.5"/>'
+             f'<text x="231" y="172" font-size="15" letter-spacing="2" fill="{t["accent"]}">PENTESTER</text>'),
         fade(0, 1.15, f'<text x="74" y="204" font-size="15" letter-spacing="2"><tspan fill="{t["dim"]}">CLASS:</tspan>'
              f'<tspan fill="{t["text"]}" dx="12">OFFENSIVE SECURITY</tspan><tspan fill="{t["faint"]}" dx="20">&#183;</tspan>'
-             f'<tspan fill="{t["dim"]}" dx="20">AFFIL:</tspan><tspan fill="{t["text"]}" dx="12">B.TECH CSE</tspan></text>'),
+             f'<tspan fill="{t["dim"]}" dx="20">AFFIL:</tspan><tspan fill="{t["text"]}" dx="12">VASCOCHAT</tspan></text>'),
         fade(0, 1.35, f'<text x="74" y="236" font-size="15" letter-spacing="2"><tspan fill="{t["dim"]}">LOC:</tspan>'
              f'<tspan fill="{t["text"]}" dx="12">INDIA</tspan><tspan fill="{t["faint"]}" dx="20">&#183;</tspan>'
              f'<tspan fill="{t["dim"]}" dx="20">STATUS:</tspan><tspan fill="{t["text"]}" dx="12">BUILDING</tspan></text>'
@@ -71,8 +70,8 @@ def header(t, mode):
         fade(0, 1.55, f'<text x="926" y="236" text-anchor="end" font-size="12" letter-spacing="2" fill="{t["faint"]}">'
              f'ANALOG INTERFACE // <tspan fill="{t["accent"]}">ROOT ACCESS</tspan></text>'),
     ]
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img" aria-label="Personnel file: Mehta, Shreenath. Designation: operator. Offensive security, B.Tech CSE, India.">
-<title>SUBJECT: MEHTA, SHREENATH / DESIGNATION: OPERATOR</title>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img" aria-label="Personnel file: Shreenath Mehta. Designation: pentester. Offensive security, VascoChat, India.">
+<title>SHREENATH MEHTA / DESIGNATION: PENTESTER</title>
 <style>text{{{FONT}}}</style>
 <rect width="1000" height="290" rx="8" fill="{t['bg']}"/>
 <rect x="1" y="1" width="998" height="288" rx="7" fill="none" stroke="{t['edge']}" stroke-width="1.5"/>
