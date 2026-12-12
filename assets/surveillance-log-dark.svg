@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 134" role="img" aria-label="Surveillance log of recent GitHub activity">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 194" role="img" aria-label="Surveillance log of recent GitHub activity">
 <title>SURVEILLANCE LOG</title>
 <style>text{font-family:'FM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
-<rect width="1000" height="134" rx="8" fill="#0A0A0C"/>
-<rect x="1" y="1" width="998" height="132" rx="7" fill="none" stroke="#1E1E23" stroke-width="1.5"/>
+<rect width="1000" height="194" rx="8" fill="#0A0A0C"/>
+<rect x="1" y="1" width="998" height="192" rx="7" fill="none" stroke="#1E1E23" stroke-width="1.5"/>
 <defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.5" fill="#FFFFFF" opacity="0.022"/></pattern></defs>
-<rect width="1000" height="134" rx="8" fill="url(#scan)"/>
+<rect width="1000" height="194" rx="8" fill="url(#scan)"/>
 <text x="48" y="46" font-size="13" letter-spacing="3" fill="#8A8A92">SURVEILLANCE LOG // LAST INTERCEPTS</text>
 <g><animate attributeName="opacity" values="1;0" keyTimes="0;0.55" calcMode="discrete" dur="1.5s" begin="0s" repeatCount="indefinite"/>
   <circle cx="892.8" cy="41.5" r="4.5" fill="#E03131"/>
@@ -12,8 +12,18 @@
 </g>
 <line x1="48" y1="62" x2="952" y2="62" stroke="#26262B" stroke-width="1.5"/>
 <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.364;1" dur="0.55s" begin="0s" fill="freeze"/>
-  <text x="48" y="92" font-size="13" letter-spacing="1" fill="#5A5A62">--.-- --:--</text>
-  <text x="192" y="92" font-size="13" letter-spacing="1" fill="#EDEDEF">NO ACTIVITY INTERCEPTED. SUBJECT DARK.</text>
-  <text x="952" y="92" text-anchor="end" font-size="13" letter-spacing="1" fill="#F5C400">[ SEARCHING ]</text>
+  <text x="48" y="92" font-size="13" letter-spacing="1" fill="#5A5A62">12.11 18:13</text>
+  <text x="192" y="92" font-size="13" letter-spacing="1" fill="#EDEDEF">PUSHED 1 COMMIT TO new-work-agri</text>
+  <text x="952" y="92" text-anchor="end" font-size="13" letter-spacing="1" fill="#F5C400">[ BENIGN ]</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.500;1" dur="0.7s" begin="0s" fill="freeze"/>
+  <text x="48" y="122" font-size="13" letter-spacing="1" fill="#5A5A62">12.10 15:43</text>
+  <text x="192" y="122" font-size="13" letter-spacing="1" fill="#EDEDEF">PUSHED 2 COMMITS TO Shreenathmehta32</text>
+  <text x="952" y="122" text-anchor="end" font-size="13" letter-spacing="1" fill="#F5C400">[ BENIGN ]</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.588;1" dur="0.85s" begin="0s" fill="freeze"/>
+  <text x="48" y="152" font-size="13" letter-spacing="1" fill="#5A5A62">12.11 16:44</text>
+  <text x="192" y="152" font-size="13" letter-spacing="1" fill="#EDEDEF">PUSHED 6 COMMITS TO new-work-agri</text>
+  <text x="952" y="152" text-anchor="end" font-size="13" letter-spacing="1" fill="#F5C400">[ PRODUCTIVE ]</text>
 </g>
 </svg>
